@@ -1,0 +1,250 @@
+{
+  "site": {
+    "brand": "lyldz",
+    "domain": "lyldzlab.cloud.run",
+    "title": "lyldz — Uygulama Kataloğu",
+    "subtitle": "Reklamsız, çevrimdışı öncelikli, tek bir işi düzgün yapan Android ve web uygulamaları.",
+    "githubUrl": "https://github.com/lyldz",
+    "generatedAt": "2026-12-26T23:15:14Z"
+  },
+  "categories": [
+    { "id": "all", "label": "Tümü" },
+    { "id": "gunluk-saglik", "label": "Günlük & Sağlık" },
+    { "id": "okuma", "label": "Okuma" },
+    { "id": "finans", "label": "Finans" },
+    { "id": "spor-oyun", "label": "Spor & Oyun" }
+  ],
+  "apps": [
+    {
+      "id": "tam-vakti",
+      "order": 1,
+      "featured": true,
+      "name": "Tam Vakti",
+      "meaning": "Vakit disiplini",
+      "category": "gunluk-saglik",
+      "categoryLabel": "Günlük",
+      "platform": "Android + Web",
+      "stack": "JavaScript · Android WebView",
+      "tagline": "Namaz vakitleri, kıble ve aylık imsakiye; reklamsız ve çevrimdışı.",
+      "summary": "Altı vakit, kıble yönü ve aylık imsakiyeyi tek yerde gösteren bir namaz vakti uygulaması. İnternet varken vakitleri sunucudan alır, yokken cihazdaki astronomi motoruyla hesaplar.",
+      "highlights": [
+        "İmsak, Güneş, Öğle, İkindi, Akşam ve Yatsı; sonraki vakte canlı geri sayım",
+        "Kıble pusulası: sensör kalibrasyonu, Kâbe'ye mesafe ve günün kıble saati",
+        "Aylık imsakiye, hicri tarih ve kerahat vakti uyarısı",
+        "7 hesaplama yöntemi, 7 ana ekran widget'ı ve 10 özgün bildirim tonu"
+      ],
+      "privacyNote": "Reklam, hesap ve izleme yok. Vakitler çevrimdışı hesaplanır; internet yalnızca çevrimiçiyken vakit/ilçe verisi ve güncelleme denetimi için kullanılır.",
+      "repo": "lyldz/tam-vakti",
+      "repoUrl": "https://github.com/lyldz/tam-vakti",
+      "icon": "/assets/icons/tam-vakti.svg",
+      "accent": "#B84A27",
+      "latestRelease": {
+        "tag": "v2.18.0",
+        "name": "Tam Vakti v2.18.0",
+        "publishedAt": "2026-12-26T18:41:12Z",
+        "url": "https://github.com/lyldz/tam-vakti/releases/tag/v2.18.0",
+        "apkUrl": "https://github.com/lyldz/tam-vakti/releases/download/v2.18.0/TamVakti-v2.18.0.apk",
+        "apkSizeBytes": 3117023,
+        "notesSummary": "Uygulama boyutu 7,66 MB'tan 3,12 MB'a indirildi, arayüz sadeleştirildi; bugün ve yarın vakitlerine hızlı bakış ile alarm ve izin sağlık şeridi eklendi."
+      }
+    },
+    {
+      "id": "varak",
+      "order": 2,
+      "featured": true,
+      "name": "Varak",
+      "meaning": "Kitap yaprağı",
+      "category": "okuma",
+      "categoryLabel": "Okuma",
+      "platform": "Android + Web",
+      "stack": "JavaScript · Capacitor 7 · foliate-js",
+      "tagline": "Sessiz, çevrimdışı EPUB okuyucu; PWA ve Android.",
+      "summary": "Kitapları bulut hesabına bağlamadan cihazda saklayıp okuyan bir EPUB okuyucu. Aynı kod tabanı tarayıcıda PWA, Android'de Capacitor kabuğuyla çalışır.",
+      "highlights": [
+        "Sayfalı, çift sayfa ve kaydırmalı görünüm; 11 tema ve 22 gömülü yazı tipi ailesi",
+        "Kaydırma, solma, kâğıt kıvrımı ve WebGL ile 3D kitap sayfa çevirme",
+        "Vurgular, notlar, yer işaretleri ve Türkçe harf duyarlı kitap arama",
+        "Kullanıcı tanımlı OPDS/BookOrbit, KOSync eşitleme ve PDF/CBZ → EPUB bağlantısı"
+      ],
+      "privacyNote": "Kitaplar cihazda IndexedDB'de tutulur, hesap gerekmez. OPDS ve KOSync kimlik bilgileri Android'de AndroidKeyStore ile şifrelenerek saklanır.",
+      "repo": "lyldz/Varak",
+      "repoUrl": "https://github.com/lyldz/Varak",
+      "icon": "/assets/icons/varak.svg",
+      "accent": "#A84322",
+      "latestRelease": {
+        "tag": "android-latest",
+        "name": "Varak v105.04 (Android)",
+        "publishedAt": "2026-11-25T07:30:32Z",
+        "url": "https://github.com/lyldz/Varak/releases/tag/android-latest",
+        "apkUrl": "https://github.com/lyldz/Varak/releases/download/android-latest/Varak-v105.04.apk",
+        "apkSizeBytes": 9013451,
+        "notesSummary": "Eşitleme ve yedekten geri yükleme daha güvenli; silmeden önce onay veya geri al, tek elle erişilen alt çubuk ve çevrimdışı açılış iyileştirmeleri eklendi."
+      }
+    },
+    {
+      "id": "fasila",
+      "order": 3,
+      "featured": false,
+      "name": "Fasıla",
+      "meaning": "Ara, aralık",
+      "category": "gunluk-saglik",
+      "categoryLabel": "Sağlık",
+      "platform": "Android",
+      "stack": "Kotlin · Jetpack Compose · Room",
+      "tagline": "Aralıklı oruç ve gün doğumu–gün batımı döngüsünü sade bir sayaçla izle.",
+      "summary": "Klasik aralıklı oruç protokollerini ve gün doğumu–gün batımı arası sirkadiyen orucu takip eden sade bir Android sayacı. Oruç–yeme döngüsünü, metabolik evreleri ve düzenliliği tek ekranda gösterir.",
+      "highlights": [
+        "12:12'den OMAD'a klasik protokoller ve tamamen özel pencere",
+        "Gün doğumu–gün batımı sirkadiyen oruç; çevrimdışı güneş hesabı",
+        "6 metabolik evre, seri takibi ve seriyi bozmayan Mola Günü",
+        "Tam ekran geçiş uyarısı, canlı bildirim, widget ve Hızlı Ayarlar kutucuğu"
+      ],
+      "privacyNote": "Oruç geçmişi cihazdaki Room veritabanında, ayarlar DataStore'da tutulur. Reklam, abonelik ve analitik yok; veriler Android'in otomatik yedeği ve cihaz aktarımı dışında tutulur.",
+      "repo": "lyldz/fasila",
+      "repoUrl": "https://github.com/lyldz/fasila",
+      "icon": "/assets/icons/fasila.svg",
+      "accent": "#C2573C",
+      "latestRelease": {
+        "tag": "v0.4.1",
+        "name": "v0.4.1",
+        "publishedAt": "2026-12-24T04:02:09Z",
+        "url": "https://github.com/lyldz/fasila/releases/tag/v0.4.1",
+        "apkUrl": "https://github.com/lyldz/fasila/releases/download/v0.4.1/app-release.apk",
+        "apkSizeBytes": 2477464,
+        "notesSummary": "Veri kaybı, oturum geçişi, alarm ve güncelleme hatalarını düzelten bakım sürümü."
+      }
+    },
+    {
+      "id": "ab",
+      "order": 4,
+      "featured": false,
+      "name": "ab",
+      "meaning": "Su",
+      "category": "gunluk-saglik",
+      "categoryLabel": "Sağlık",
+      "platform": "Android",
+      "stack": "Kotlin · Jetpack Compose · Room",
+      "tagline": "Günün saat aralığına göre su hatırlatması; reklamsız Android uygulaması.",
+      "summary": "Günün belirlediği saat aralığını ve günlük su hedefini kullanarak sabit aralıklı bir hatırlatma planı çıkaran su takip uygulaması. Geride kalınca bildirimler sıklaşmaz; önerilen miktar kalan suya göre ayarlanır.",
+      "highlights": [
+        "Kalkış ve yatış saatine göre çalışan, isteğe bağlı sabit aralıklı hatırlatma planı",
+        "Bildirim, widget ve Hızlı Ayarlar kutucuğundan tek dokunuşla su ekleme",
+        "Kilo, hareket düzeyi ve günün en yüksek sıcaklığına göre otomatik hedef",
+        "7 ve 30 günlük grafikler, seri takibi ve JSON yedeği"
+      ],
+      "privacyNote": "Reklam, analytics, hesap ve Google Play Services yok. İnternet yalnızca hava sıcaklığı/şehir araması (Open-Meteo) ve güncelleme denetimi için kullanılır; konum izni isteğe bağlıdır.",
+      "repo": "lyldz/ab",
+      "repoUrl": "https://github.com/lyldz/ab",
+      "icon": "/assets/icons/ab.svg",
+      "accent": "#0E7490",
+      "latestRelease": {
+        "tag": "v0.6.1",
+        "name": "v0.6.1 · Kaynak",
+        "publishedAt": "2026-12-23T22:24:41Z",
+        "url": "https://github.com/lyldz/ab/releases/tag/v0.6.1",
+        "apkUrl": "https://github.com/lyldz/ab/releases/download/v0.6.1/app-release.apk",
+        "apkSizeBytes": 2808615,
+        "notesSummary": "Widget artık varsayılan bardakla birlikte ayarlı üç hızlı ekleme miktarını gösteriyor; gerektiğinde Özel ikinci satıra geçiyor."
+      }
+    },
+    {
+      "id": "yekun",
+      "order": 5,
+      "featured": false,
+      "name": "Yekün",
+      "meaning": "Toplam",
+      "category": "finans",
+      "categoryLabel": "Finans",
+      "platform": "Android",
+      "stack": "Kotlin · Jetpack Compose · Room",
+      "tagline": "Gelir ve gideri hesap makinesi rahatlığıyla kaydet, kasadaki kalanı gör.",
+      "summary": "Günlük gelir ve giderleri tek ekranda, hesap makinesi benzeri tuş takımıyla kaydeden bir kasa takip uygulaması. Kasadaki kalanı düz mantıkla, Toplam Gelir − Toplam Gider olarak gösterir.",
+      "highlights": [
+        "4×4 tuş takımıyla kuruş hassasiyetinde gelir ve gider kaydı",
+        "KASADA KALAN = Toplam Gelir − Toplam Gider hesabı",
+        "12 aylık geçmiş, düzenleme/silme, geri alma ve dönem raporu",
+        "12 aylık sütun grafik, 40 para birimli çevirici, SAF JSON ve isteğe bağlı Drive yedeği"
+      ],
+      "privacyNote": "İşlemler cihazdaki Room veritabanında, ayarlar DataStore'da tutulur. İnternet yalnızca isteğe bağlı Google Drive yedeği, kapatılabilir güncelleme denetimi ve döviz kurları için kullanılır; kimlik veya telemetri gönderilmez.",
+      "repo": "lyldz/yekun",
+      "repoUrl": "https://github.com/lyldz/yekun",
+      "icon": "/assets/icons/yekun.svg",
+      "accent": "#007A4D",
+      "latestRelease": {
+        "tag": "v100.05",
+        "name": "v100.05",
+        "publishedAt": "2026-12-25T07:34:58Z",
+        "url": "https://github.com/lyldz/yekun/releases/tag/v100.05",
+        "apkUrl": "https://github.com/lyldz/yekun/releases/download/v100.05/yekun-v100.05-release.apk",
+        "apkSizeBytes": 2153468,
+        "notesSummary": "Güncelleme denetimine GitHub REST API yedekleri, döviz kuruna ikinci bir yedek uç nokta eklendi."
+      }
+    },
+    {
+      "id": "cuha",
+      "order": 6,
+      "featured": false,
+      "name": "Çuha",
+      "meaning": "Bilardo çuhası",
+      "category": "spor-oyun",
+      "categoryLabel": "Oyun",
+      "platform": "Android",
+      "stack": "Kotlin · Jetpack Compose · OpenGL ES 3.0",
+      "tagline": "Kendi fizik motoru ve 3B görünümüyle Android bilardo oyunu.",
+      "summary": "Telefon ekranında yukarıdan sabit 3B kamera açısıyla oynanan bir 8-Top bilardo oyunu. Falso, bant, delik ağzı ve ıstaka eğimini gerçek fizikle simüle eder.",
+      "highlights": [
+        "8-Top: yapay zekaya karşı (Kolay, Orta, Zor) veya aynı telefonda iki oyuncu",
+        "Kendi 3B fizik motoru: kayma–yuvarlanma, throw, bant sekmesi ve ıstaka eğimi",
+        "Serbest antrenman ve Fizik Laboratuvarı: 5 hazır diziliş, geri al ve tekrar izle",
+        "7/8/9 ft masa seçimi, 3 tema ve 2 fizik profili (Simülasyon / Rahat)"
+      ],
+      "privacyNote": "Çevrimdışı oynanır; internet yalnızca Ayarlar'dan güncelleme denetlenirken ve güncelleme indirilirken kullanılır.",
+      "repo": "lyldz/cuha",
+      "repoUrl": "https://github.com/lyldz/cuha",
+      "icon": "/assets/icons/cuha.svg",
+      "accent": "#8A6A12",
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "name": "v0.1.0",
+        "publishedAt": "2026-12-06T19:37:09Z",
+        "url": "https://github.com/lyldz/cuha/releases/tag/v0.1.0",
+        "apkUrl": "https://github.com/lyldz/cuha/releases/download/v0.1.0/app-release.apk",
+        "apkSizeBytes": 1039736,
+        "notesSummary": "İlk sürüm: 3B bilardo fizik motoru, 8-Top ve antrenman modları, OpenGL ES 3.0 görünüm ve prosedürel sesler."
+      }
+    },
+    {
+      "id": "evc",
+      "order": 7,
+      "featured": false,
+      "name": "Evc",
+      "meaning": "Doruk, en yüksek nokta",
+      "category": "spor-oyun",
+      "categoryLabel": "Spor",
+      "platform": "Android",
+      "stack": "Kotlin · Jetpack Compose · DataStore",
+      "tagline": "1RM, RPE ve barbell plaka hesabı; spor salonunda çevrimdışı çalışır.",
+      "summary": "Kuvvet antrenmanı ve powerlifting için 1RM/RPE hesaplayıcı ve barbell plaka hesaplayıcı. Ağır setler arasında iki hesabı tek elle ve sıfır gecikmeyle çözer.",
+      "highlights": [
+        "1RM & RPE hesaplayıcı: Epley, RTS matrisi, Brzycki ve Lombardi formülleri",
+        "Yüzdelik tablosu, hedef (back-off) set hesabı ve tek tıkla plaka hesaplayıcıya aktarım",
+        "IPF/IWF renk kodlu barbell plaka hesaplayıcı; ısınma geçişleri ve tersine hesap",
+        "Geçmiş, e1RM zaman grafiği, kişisel rekorlar ve haftalık toplam hacim"
+      ],
+      "privacyNote": "Veriler cihazda DataStore'da tutulur; reklam, hesap ve takip yok. İnternet yalnızca isteğe bağlı güncelleme denetimi için kullanılır.",
+      "repo": "lyldz/evc",
+      "repoUrl": "https://github.com/lyldz/evc",
+      "icon": "/assets/icons/evc.svg",
+      "accent": "#B45309",
+      "latestRelease": {
+        "tag": "v100.06",
+        "name": "Evc v100.06 (Android)",
+        "publishedAt": "2026-12-22T12:30:08Z",
+        "url": "https://github.com/lyldz/evc/releases/tag/v100.06",
+        "apkUrl": "https://github.com/lyldz/evc/releases/download/v100.06/Evc-v100.06.apk",
+        "apkSizeBytes": 1782624,
+        "notesSummary": "Android APK yayını; kurulum için Evc-v100.06.apk veya Evc.apk indirilebilir."
+      }
+    }
+  ]
+}

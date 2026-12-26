@@ -1,0 +1,5 @@
+.git/
+.gitignore
+tests/
+playwright-screenshots/
+*.md

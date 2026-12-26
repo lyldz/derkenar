@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>lyldz — Uygulama Kataloğu</title>
+  <meta name="description" content="Kişisel ihtiyaçtan doğan, reklamsız ve çevrimdışı öncelikli 7 açık kaynak Android ve web uygulaması.">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="/" aria-label="lyldz Uygulama Kataloğu">
+        <span class="brand-name">lyldz</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">Uygulama Kataloğu</span>
+      </a>
+      <div class="masthead-actions">
+        <span class="app-count" id="appCount">— uygulama</span>
+        <a class="masthead-link" href="https://github.com/lyldz" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Koyu temaya geç" aria-pressed="false">
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <h1 class="hero-title" id="heroTitle">Tek bir işi düzgün yapan, reklamsız ve çevrimdışı uygulamalar.</h1>
+        <p class="hero-lead">Kişisel ihtiyaçtan doğan, hesap zorunluluğu ve izleme barındırmayan 7 açık kaynak Android ve web aracı.</p>
+      </div>
+      <aside class="hero-facts" aria-label="Katalog Özeti">
+        <div class="fact">
+          <span class="fact-value" id="statApps">—</span>
+          <span class="fact-label">Açık uygulama</span>
+        </div>
+        <div class="fact">
+          <span class="fact-value">0</span>
+          <span class="fact-label">Reklam ve izleyici</span>
+        </div>
+        <div class="fact">
+          <span class="fact-value fact-value-word">Doğrudan</span>
+          <span class="fact-label">GitHub APK indirme</span>
+        </div>
+        <p class="sync-status" id="syncStatus">
+          <span class="sync-dot" aria-hidden="true"></span>
+          <span id="syncText">Sürüm kaynağı denetleniyor</span>
+        </p>
+      </aside>
+    </section>
+
+    <nav class="filters" aria-label="Kategori Filtresi">
+      <div class="wrap">
+        <div class="filter-track" id="filterBar" role="group" aria-label="Kategoriler"></div>
+      </div>
+    </nav>
+
+    <section class="wrap catalog" id="catalog" aria-label="Uygulamalar"></section>
+
+    <section class="principles wrap" aria-label="Atölye İlkeleri">
+      <div class="principle">
+        <span class="principle-num">01</span>
+        <h2>Çevrimdışı Öncelikli</h2>
+        <p>Temel işlevler internet olmadan da çalışır.</p>
+      </div>
+      <div class="principle">
+        <span class="principle-num">02</span>
+        <h2>Reklamsız ve İzleyicisiz</h2>
+        <p>Hesap, reklam ağı ve analitik yoktur.</p>
+      </div>
+      <div class="principle">
+        <span class="principle-num">03</span>
+        <h2>Hafif ve Tek Amaçlı</h2>
+        <p>Her uygulama tek bir işi düzgün yapmak üzere indirilir.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">
+        <span>lyldz</span> · <a href="https://lyldzlab.cloud.run">lyldzlab.cloud.run</a> ·
+        <a href="https://github.com/lyldz" target="_blank" rel="noopener noreferrer">github.com/lyldz</a>
+      </p>
+      <p class="footer-meta">
+        <span id="footerSource">Kayıtlı sürüm özeti</span> · Son senkronizasyon: <time id="footerSync">—</time>
+      </p>
+    </div>
+  </footer>
+
+  <div class="scrim" id="scrim" aria-hidden="true"></div>
+
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true" inert></aside>
+</body>
+</html>
