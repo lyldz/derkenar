@@ -79,7 +79,7 @@ async function fetchLatestRelease(repo, fetchImpl) {
   const controller = new AbortController();
   const headers = {
     Accept: 'application/vnd.github+json',
-    'User-Agent': 'lyldzlab-showcase',
+    'User-Agent': 'derkenar-showcase',
   };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
@@ -194,7 +194,7 @@ export function createAppServer({
     const isAPI = pathname === '/api' || pathname.startsWith('/api/');
     if (request.method === 'GET' || request.method === 'HEAD') {
       if (pathname === '/healthz') {
-        return sendJSON(200, { ok: true, service: 'lyldzlab', uptimeSec: Math.floor(process.uptime() - startedAt) });
+        return sendJSON(200, { ok: true, service: 'derkenar', uptimeSec: Math.floor(process.uptime() - startedAt) });
       }
       if (pathname === '/api/apps') {
         try {

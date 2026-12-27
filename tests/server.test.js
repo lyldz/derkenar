@@ -8,7 +8,7 @@ import test from 'node:test';
 import { gunzipSync } from 'node:zlib';
 import { createAppServer } from '../server.js';
 
-const HTML = '<!doctype html><title>lyldzlab fixture</title>';
+const HTML = '<!doctype html><title>derkenar fixture</title>';
 const APP = {
   repo: 'example/catalog-app',
   latestRelease: {
@@ -33,7 +33,7 @@ const RELEASE = {
 };
 
 async function fixture(t, { apps = [APP], ...options } = {}) {
-  const directory = await mkdtemp(join(tmpdir(), 'lyldzlab-test-'));
+  const directory = await mkdtemp(join(tmpdir(), 'derkenar-test-'));
   const publicDir = join(directory, 'public');
   const dataFile = join(directory, 'apps.json');
   let server;
@@ -81,7 +81,7 @@ test('health returns service status and security headers', async (t) => {
   assert.match(headers['content-type'], /^application\/json/);
   const health = JSON.parse(body);
   assert.equal(health.ok, true);
-  assert.equal(health.service, 'lyldzlab');
+  assert.equal(health.service, 'derkenar');
   assert.ok(Number.isInteger(health.uptimeSec) && health.uptimeSec >= 0);
   assert.equal(headers['x-content-type-options'], 'nosniff');
   assert.equal(headers['x-frame-options'], 'DENY');
@@ -183,7 +183,7 @@ test('live releases map to the catalog and concurrent requests share the cached 
     calls += 1;
     markFetchStarted();
     assert.equal(url, 'https://api.github.com/repos/example/catalog-app/releases/latest');
-    assert.equal(headers['User-Agent'], 'lyldzlab-showcase');
+    assert.equal(headers['User-Agent'], 'derkenar-showcase');
     return pendingRelease;
   };
   const { request, server } = await fixture(t, { fetchImpl });

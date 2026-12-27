@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const THEME_KEY = 'lyldzlab-theme';
+  const THEME_KEY = 'derkenar-theme';
   const dateFormatter = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
   const sizeFormatter = new Intl.NumberFormat('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
