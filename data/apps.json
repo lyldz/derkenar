@@ -5,7 +5,7 @@
     "title": "Derkenar — Uygulama Kataloğu",
     "subtitle": "Reklamsız, çevrimdışı öncelikli, tek bir işi düzgün yapan Android ve web uygulamaları.",
     "githubUrl": "https://github.com/lyldz",
-    "generatedAt": "2026-12-29T14:30:39Z"
+    "generatedAt": "2026-12-29T16:36:35Z"
   },
   "categories": [
     { "id": "all", "label": "Tümü" },
@@ -237,13 +237,13 @@
       "icon": "/assets/icons/evc.svg",
       "accent": "#B45309",
       "latestRelease": {
-        "tag": "v100.06",
-        "name": "Evc v100.06 (Android)",
-        "publishedAt": "2026-12-22T12:30:08Z",
-        "url": "https://github.com/lyldz/evc/releases/tag/v100.06",
-        "apkUrl": "https://github.com/lyldz/evc/releases/download/v100.06/Evc-v100.06.apk",
+        "tag": "v100.07",
+        "name": "Evc v100.07 (Android)",
+        "publishedAt": "2026-12-29T15:15:20Z",
+        "url": "https://github.com/lyldz/evc/releases/tag/v100.07",
+        "apkUrl": "https://github.com/lyldz/evc/releases/download/v100.07/Evc-v100.07.apk",
         "apkSizeBytes": 1782624,
-        "notesSummary": "Android APK yayını; kurulum için Evc-v100.06.apk veya Evc.apk indirilebilir."
+        "notesSummary": "Android APK yayını; kurulum için Evc-v100.07.apk veya Evc.apk indirilebilir."
       }
     },
     {
@@ -303,13 +303,13 @@
       "icon": "/assets/icons/tesbik.svg",
       "accent": "#B96A22",
       "latestRelease": {
-        "tag": "v0.2.1",
-        "name": "Tesbik v0.2.1",
-        "publishedAt": "2026-12-29T12:21:09Z",
-        "url": "https://github.com/lyldz/tesbik/releases/tag/v0.2.1",
-        "apkUrl": "https://github.com/lyldz/tesbik/releases/download/v0.2.1/app-release.apk",
-        "apkSizeBytes": 1446812,
-        "notesSummary": "Malzeme bazlı boncuk sesleri daha dolgun ve sıcak hale getirilerek yenilendi; release notlarına SHA-256 özeti üretimi eklendi."
+        "tag": "v0.3.0",
+        "name": "Tesbik v0.3.0",
+        "publishedAt": "2026-12-29T15:51:54Z",
+        "url": "https://github.com/lyldz/tesbik/releases/tag/v0.3.0",
+        "apkUrl": "https://github.com/lyldz/tesbik/releases/download/v0.3.0/app-release.apk",
+        "apkSizeBytes": 1670948,
+        "notesSummary": "Boncuk sesleri gerçek CC0 kayıtlı seslerle değiştirildi ve ses çalma SoundPool ile yenilendi."
       }
     }
   ]

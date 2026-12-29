@@ -322,10 +322,13 @@ test('the shipped catalog snapshot lists nine apps with valid metadata and icons
   assert.equal(byId.get('rasit').latestRelease.tag, 'v0.1.2');
   assert.equal(byId.get('rasit').latestRelease.apkUrl, 'https://github.com/lyldz/rasit/releases/download/v0.1.2/app-release.apk');
   assert.equal(byId.get('rasit').latestRelease.apkSizeBytes, 55067644);
+  assert.equal(byId.get('evc').latestRelease.tag, 'v100.07');
+  assert.equal(byId.get('evc').latestRelease.apkUrl, 'https://github.com/lyldz/evc/releases/download/v100.07/Evc-v100.07.apk');
+  assert.equal(byId.get('evc').latestRelease.apkSizeBytes, 1782624);
   assert.equal(byId.get('tesbik').name, 'Tesbik');
-  assert.equal(byId.get('tesbik').latestRelease.tag, 'v0.2.1');
-  assert.equal(byId.get('tesbik').latestRelease.apkUrl, 'https://github.com/lyldz/tesbik/releases/download/v0.2.1/app-release.apk');
-  assert.equal(byId.get('tesbik').latestRelease.apkSizeBytes, 1446812);
+  assert.equal(byId.get('tesbik').latestRelease.tag, 'v0.3.0');
+  assert.equal(byId.get('tesbik').latestRelease.apkUrl, 'https://github.com/lyldz/tesbik/releases/download/v0.3.0/app-release.apk');
+  assert.equal(byId.get('tesbik').latestRelease.apkSizeBytes, 1670948);
 
   const expectedReleases = {
     'tam-vakti': ['v2.18.2', 'https://github.com/lyldz/tam-vakti/releases/download/v2.18.2/TamVakti-v2.18.2.apk', 3118563],
