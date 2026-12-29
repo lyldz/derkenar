@@ -4,7 +4,7 @@ lyldz’nin açık kaynak Android ve web uygulamalarını bir araya getiren kata
 
 Canlı adres [derkenar.cloud.run](https://derkenar.cloud.run), kaynak depo [github.com/lyldz/derkenar](https://github.com/lyldz/derkenar).
 
-`data/apps.json` dosyasında yedi uygulama yer alır: Tam Vakti, Varak, Fasıla, ab, Yekün, Çuha ve Evc.
+`data/apps.json` dosyasında dokuz uygulama yer alır: Tam Vakti, Varak, Fasıla, ab, Yekün, Çuha, Evc, Rasıt ve Tesbik.
 
 ## Yerel çalıştırma
 

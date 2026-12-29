@@ -5,7 +5,7 @@
     "title": "Derkenar — Uygulama Kataloğu",
     "subtitle": "Reklamsız, çevrimdışı öncelikli, tek bir işi düzgün yapan Android ve web uygulamaları.",
     "githubUrl": "https://github.com/lyldz",
-    "generatedAt": "2026-12-26T23:15:14Z"
+    "generatedAt": "2026-12-29T10:10:00Z"
   },
   "categories": [
     { "id": "all", "label": "Tümü" },
@@ -244,6 +244,72 @@
         "apkUrl": "https://github.com/lyldz/evc/releases/download/v100.06/Evc-v100.06.apk",
         "apkSizeBytes": 1782624,
         "notesSummary": "Android APK yayını; kurulum için Evc-v100.06.apk veya Evc.apk indirilebilir."
+      }
+    },
+    {
+      "id": "rasit",
+      "order": 8,
+      "featured": false,
+      "name": "Rasıt",
+      "meaning": "Gözcü, gözlemci",
+      "category": "gunluk-saglik",
+      "categoryLabel": "Hava Durumu",
+      "platform": "Android",
+      "stack": "Kotlin · Jetpack Compose · MapLibre",
+      "tagline": "Sade, reklamsız Türkçe hava durumu; radar, saatlik ve günlük tahmin.",
+      "summary": "Konumunuz ve kayıtlı şehirler için sıcaklık, hava kalitesi, polen, UV, rüzgâr ve yağış bilgisini tek ekranda gösteren çevrimdışı öncelikli hava durumu uygulaması. Open-Meteo verisiyle çalışır; canlı yağış radarı MapLibre ve RainViewer üzerinde açılır.",
+      "highlights": [
+        "Anlık durum, 24 saatlik tahmin ve 7–10 günlük özet; AQI, PM2.5, polen, UV ve rüzgâr hamlesi",
+        "MapLibre + RainViewer canlı yağış radarı (son 2 saat) ve saatlik yağış mm grafiği",
+        "GPS konum, 81 il + 510 ilçe gömülü arama ve sınırsız kayıtlı şehir",
+        "Glance widget, yağmur/şiddetli hava bildirimi ve Android 16+ canlı güncelleme bildirimi"
+      ],
+      "privacyNote": "Reklam, hesap ve izleme yok. Hava verisi Open-Meteo'dan, radar görüntüsü RainViewer'dan alınır. Tahminler cihazda önbelleğe alınır ve internet yokken son veriler gösterilir; güncelleme denetimi GitHub Releases üzerinden yapılır.",
+      "repo": "lyldz/rasit",
+      "repoUrl": "https://github.com/lyldz/rasit",
+      "icon": "/assets/icons/rasit.svg",
+      "accent": "#285875",
+      "latestRelease": {
+        "tag": "v0.1.2",
+        "name": "Rasıt v0.1.2",
+        "publishedAt": "2026-12-29T10:06:31Z",
+        "url": "https://github.com/lyldz/rasit/releases/tag/v0.1.2",
+        "apkUrl": "https://github.com/lyldz/rasit/releases/download/v0.1.2/app-release.apk",
+        "apkSizeBytes": 55067644,
+        "notesSummary": "İlk normal imzalı sürüm: varsayılan veri kaynağı Open-Meteo oldu, kendi sunucu isteğe bağlı ayara taşındı ve SHA-256 özeti yayınlanmaya başlandı."
+      }
+    },
+    {
+      "id": "tesbik",
+      "order": 9,
+      "featured": false,
+      "name": "Tesbik",
+      "meaning": "Zikir halkası",
+      "category": "gunluk-saglik",
+      "categoryLabel": "Günlük",
+      "platform": "Android",
+      "stack": "Kotlin · Jetpack Compose · DataStore",
+      "tagline": "Fizik tabanlı 3B tesbih; 33, 99 ve 100 modlarıyla çevrimdışı zikir sayacı.",
+      "summary": "İp, boncuk ve durak halkalarını gerçek fizikle simüle eden 3B tesbih uygulaması. Beş malzeme teması, hazır ve özel zikirler, kuru tık-tak sesi ve titreşimle sayaç tutar; internet izni istemeden çevrimdışı çalışır.",
+      "highlights": [
+        "Fizik tabanlı 3B tesbih: ağırlıklı boncuklar, merkez ip ve doğal hareket",
+        "5 malzeme teması: Sıkma Kehribar, Doğal İnci, Oltu Taşı, Kuka Ağacı, Zümrüt Yeşim",
+        "33 / 99 / 100 modları; 100 modunda 33, 66 ve 99 durak halkaları",
+        "6 hazır zikir, özel zikir ekleme/silme, Arapça hat ve günlük toplam"
+      ],
+      "privacyNote": "INTERNET izni yoktur; reklam, hesap ve izleme yoktur. Yalnızca titreşim izni kullanılır; tüm zikirler ve sayaç verileri cihazda DataStore içinde saklanır.",
+      "repo": "lyldz/tesbik",
+      "repoUrl": "https://github.com/lyldz/tesbik",
+      "icon": "/assets/icons/tesbik.svg",
+      "accent": "#B96A22",
+      "latestRelease": {
+        "tag": "v0.2.0",
+        "name": "Tesbik v0.2.0",
+        "publishedAt": "2026-12-29T07:48:52Z",
+        "url": "https://github.com/lyldz/tesbik/releases/tag/v0.2.0",
+        "apkUrl": "https://github.com/lyldz/tesbik/releases/download/v0.2.0/app-release.apk",
+        "apkSizeBytes": 1446812,
+        "notesSummary": "Merkez ip, doğal 3B boncuk ve durak halkaları, monokrom ikonlar, ivmeli fizik ve yeni 4 varyantlı kuru tık-tak sesleri."
       }
     }
   ]

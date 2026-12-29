@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { once } from 'node:events';
-import { mkdir, mkdtemp, rm, symlink, writeFile } from 'node:fs/promises';
+import { access, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from 'node:fs/promises';
 import { request as httpRequest } from 'node:http';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -279,4 +279,51 @@ test('unknown routes respond with a plain 404 or a JSON 404 under /api', async (
   assert.equal(api.status, 404);
   assert.match(api.headers['content-type'], /^application\/json/);
   assert.deepEqual(JSON.parse(api.body), { error: 'Not Found' });
+});
+
+test('the shipped catalog snapshot lists nine apps with valid metadata and icons', async () => {
+  const raw = await readFile(new URL('../data/apps.json', import.meta.url), 'utf8');
+  const catalog = JSON.parse(raw);
+  assert.equal(catalog.site.brand, 'Derkenar');
+  assert.doesNotMatch(raw, /tasocagi|defterdar|harf\s+tepsisi|pdf-epub|varak-lore/iu);
+
+  const expectedIds = ['tam-vakti', 'varak', 'fasila', 'ab', 'yekun', 'cuha', 'evc', 'rasit', 'tesbik'];
+  assert.deepEqual(catalog.apps.map((app) => app.id), expectedIds);
+  assert.deepEqual([...catalog.apps.map((app) => app.order)].sort((a, b) => a - b), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  const categoryIds = new Set(catalog.categories.map((category) => category.id));
+
+  for (const app of catalog.apps) {
+    for (const field of ['name', 'meaning', 'category', 'categoryLabel', 'platform', 'stack', 'tagline', 'summary', 'privacyNote', 'repo', 'repoUrl', 'icon', 'accent']) {
+      assert.equal(typeof app[field], 'string', `${app.id} ${field}`);
+      assert.ok(app[field].length > 0, `${app.id} ${field} empty`);
+    }
+    assert.ok(categoryIds.has(app.category), `${app.id} category`);
+    assert.match(app.repo, /^lyldz\/[\w.-]+$/);
+    assert.equal(app.repoUrl, `https://github.com/${app.repo}`);
+    assert.ok(Array.isArray(app.highlights) && app.highlights.length >= 4, `${app.id} highlights`);
+    assert.match(app.icon, /^\/assets\/icons\/[\w.-]+\.svg$/);
+    const iconUrl = new URL(`../public${app.icon}`, import.meta.url);
+    await access(iconUrl);
+    assert.match(await readFile(iconUrl, 'utf8'), /^<svg [^>]*viewBox="0 0 \d+ \d+"/);
+
+    const release = app.latestRelease;
+    for (const field of ['tag', 'name', 'publishedAt', 'url', 'apkUrl', 'notesSummary']) {
+      assert.equal(typeof release[field], 'string', `${app.id} release.${field}`);
+      assert.ok(release[field].length > 0, `${app.id} release.${field} empty`);
+    }
+    assert.ok(Number.isInteger(release.apkSizeBytes) && release.apkSizeBytes > 0, `${app.id} apk size`);
+    assert.equal(release.url, `${app.repoUrl}/releases/tag/${release.tag}`);
+    assert.ok(release.apkUrl.startsWith(`${app.repoUrl}/releases/download/${release.tag}/`), `${app.id} apk url`);
+    assert.ok(release.apkUrl.endsWith('.apk'), `${app.id} apk url extension`);
+  }
+
+  const byId = new Map(catalog.apps.map((app) => [app.id, app]));
+  assert.equal(byId.get('rasit').name, 'Rasıt');
+  assert.equal(byId.get('rasit').latestRelease.tag, 'v0.1.2');
+  assert.equal(byId.get('rasit').latestRelease.apkUrl, 'https://github.com/lyldz/rasit/releases/download/v0.1.2/app-release.apk');
+  assert.equal(byId.get('rasit').latestRelease.apkSizeBytes, 55067644);
+  assert.equal(byId.get('tesbik').name, 'Tesbik');
+  assert.equal(byId.get('tesbik').latestRelease.tag, 'v0.2.0');
+  assert.equal(byId.get('tesbik').latestRelease.apkUrl, 'https://github.com/lyldz/tesbik/releases/download/v0.2.0/app-release.apk');
+  assert.equal(byId.get('tesbik').latestRelease.apkSizeBytes, 1446812);
 });
