@@ -5,7 +5,7 @@
     "title": "Derkenar — Uygulama Kataloğu",
     "subtitle": "Reklamsız, çevrimdışı öncelikli, tek bir işi düzgün yapan Android ve web uygulamaları.",
     "githubUrl": "https://github.com/lyldz",
-    "generatedAt": "2026-12-29T10:10:00Z"
+    "generatedAt": "2026-12-29T14:30:39Z"
   },
   "categories": [
     { "id": "all", "label": "Tümü" },
@@ -39,13 +39,13 @@
       "icon": "/assets/icons/tam-vakti.svg",
       "accent": "#B84A27",
       "latestRelease": {
-        "tag": "v2.18.0",
-        "name": "Tam Vakti v2.18.0",
-        "publishedAt": "2026-12-26T18:41:12Z",
-        "url": "https://github.com/lyldz/tam-vakti/releases/tag/v2.18.0",
-        "apkUrl": "https://github.com/lyldz/tam-vakti/releases/download/v2.18.0/TamVakti-v2.18.0.apk",
-        "apkSizeBytes": 3117023,
-        "notesSummary": "Uygulama boyutu 7,66 MB'tan 3,12 MB'a indirildi, arayüz sadeleştirildi; bugün ve yarın vakitlerine hızlı bakış ile alarm ve izin sağlık şeridi eklendi."
+        "tag": "v2.18.2",
+        "name": "Tam Vakti v2.18.2",
+        "publishedAt": "2026-12-28T14:05:43Z",
+        "url": "https://github.com/lyldz/tam-vakti/releases/tag/v2.18.2",
+        "apkUrl": "https://github.com/lyldz/tam-vakti/releases/download/v2.18.2/TamVakti-v2.18.2.apk",
+        "apkSizeBytes": 3118563,
+        "notesSummary": "Android 16 ve üzeri telefonlarda sabit vakit bildirimi, sıradaki vakte geri sayan HyperOS canlı bildirim adası ve ilerleme çubuğuyla yenilendi; Android 15 ve altında bildirim değişmiyor."
       }
     },
     {
@@ -73,12 +73,12 @@
       "accent": "#A84322",
       "latestRelease": {
         "tag": "android-latest",
-        "name": "Varak v105.04 (Android)",
+        "name": "Varak v108.08 (Android)",
         "publishedAt": "2026-11-25T07:30:32Z",
         "url": "https://github.com/lyldz/Varak/releases/tag/android-latest",
-        "apkUrl": "https://github.com/lyldz/Varak/releases/download/android-latest/Varak-v105.04.apk",
-        "apkSizeBytes": 9013451,
-        "notesSummary": "Eşitleme ve yedekten geri yükleme daha güvenli; silmeden önce onay veya geri al, tek elle erişilen alt çubuk ve çevrimdışı açılış iyileştirmeleri eklendi."
+        "apkUrl": "https://github.com/lyldz/Varak/releases/download/android-latest/Varak-v108.08.apk",
+        "apkSizeBytes": 6646036,
+        "notesSummary": "Varak Dinle'de kişi araması yavaş bağlantıda 5,5 saniyeye kadar bekliyor, anlatıcı sesi ana kahramanın cinsiyetine göre seçiliyor ve kişi listesi yanıt biçimi netleştirildi."
       }
     },
     {
@@ -105,13 +105,13 @@
       "icon": "/assets/icons/fasila.svg",
       "accent": "#C2573C",
       "latestRelease": {
-        "tag": "v0.4.1",
-        "name": "v0.4.1",
-        "publishedAt": "2026-12-24T04:02:09Z",
-        "url": "https://github.com/lyldz/fasila/releases/tag/v0.4.1",
-        "apkUrl": "https://github.com/lyldz/fasila/releases/download/v0.4.1/app-release.apk",
-        "apkSizeBytes": 2477464,
-        "notesSummary": "Veri kaybı, oturum geçişi, alarm ve güncelleme hatalarını düzelten bakım sürümü."
+        "tag": "v0.6.1",
+        "name": "v0.6.1",
+        "publishedAt": "2026-12-28T14:50:56Z",
+        "url": "https://github.com/lyldz/fasila/releases/tag/v0.6.1",
+        "apkUrl": "https://github.com/lyldz/fasila/releases/download/v0.6.1/app-release.apk",
+        "apkSizeBytes": 2306631,
+        "notesSummary": "Sirkadiyen, oruç protokolü, GPS ve yedek bütünlüğünde Tear Pass 1–4 taramasında yakalanan 9 gerçek hatayı düzelten, 2 savunma sertleştirmesi içeren bakım sürümü."
       }
     },
     {
@@ -138,13 +138,13 @@
       "icon": "/assets/icons/ab.svg",
       "accent": "#0E7490",
       "latestRelease": {
-        "tag": "v0.6.1",
-        "name": "v0.6.1 · Kaynak",
-        "publishedAt": "2026-12-23T22:24:41Z",
-        "url": "https://github.com/lyldz/ab/releases/tag/v0.6.1",
-        "apkUrl": "https://github.com/lyldz/ab/releases/download/v0.6.1/app-release.apk",
-        "apkSizeBytes": 2808615,
-        "notesSummary": "Widget artık varsayılan bardakla birlikte ayarlı üç hızlı ekleme miktarını gösteriyor; gerektiğinde Özel ikinci satıra geçiyor."
+        "tag": "v0.6.5",
+        "name": "v0.6.5 · Kaynak",
+        "publishedAt": "2026-12-28T12:56:32Z",
+        "url": "https://github.com/lyldz/ab/releases/tag/v0.6.5",
+        "apkUrl": "https://github.com/lyldz/ab/releases/download/v0.6.5/app-release.apk",
+        "apkSizeBytes": 2809155,
+        "notesSummary": "Uygulama içi güncelleyiciyi düzelten sürüm: istek başlıkları her yönlendirme adımında uygulanıyor; v0.6.2–v0.6.4 kullanıcıları tek seferlik elle kurulum yapmalı."
       }
     },
     {
@@ -171,13 +171,13 @@
       "icon": "/assets/icons/yekun.svg",
       "accent": "#007A4D",
       "latestRelease": {
-        "tag": "v100.05",
-        "name": "v100.05",
-        "publishedAt": "2026-12-25T07:34:58Z",
-        "url": "https://github.com/lyldz/yekun/releases/tag/v100.05",
-        "apkUrl": "https://github.com/lyldz/yekun/releases/download/v100.05/yekun-v100.05-release.apk",
+        "tag": "v100.07",
+        "name": "v100.07",
+        "publishedAt": "2026-12-29T13:51:28Z",
+        "url": "https://github.com/lyldz/yekun/releases/tag/v100.07",
+        "apkUrl": "https://github.com/lyldz/yekun/releases/download/v100.07/yekun-v100.07-release.apk",
         "apkSizeBytes": 2153468,
-        "notesSummary": "Güncelleme denetimine GitHub REST API yedekleri, döviz kuruna ikinci bir yedek uç nokta eklendi."
+        "notesSummary": "Tear taramasında yakalanan bütünlük hatalarını düzelten bakım sürümü."
       }
     },
     {
@@ -303,13 +303,13 @@
       "icon": "/assets/icons/tesbik.svg",
       "accent": "#B96A22",
       "latestRelease": {
-        "tag": "v0.2.0",
-        "name": "Tesbik v0.2.0",
-        "publishedAt": "2026-12-29T07:48:52Z",
-        "url": "https://github.com/lyldz/tesbik/releases/tag/v0.2.0",
-        "apkUrl": "https://github.com/lyldz/tesbik/releases/download/v0.2.0/app-release.apk",
+        "tag": "v0.2.1",
+        "name": "Tesbik v0.2.1",
+        "publishedAt": "2026-12-29T12:21:09Z",
+        "url": "https://github.com/lyldz/tesbik/releases/tag/v0.2.1",
+        "apkUrl": "https://github.com/lyldz/tesbik/releases/download/v0.2.1/app-release.apk",
         "apkSizeBytes": 1446812,
-        "notesSummary": "Merkez ip, doğal 3B boncuk ve durak halkaları, monokrom ikonlar, ivmeli fizik ve yeni 4 varyantlı kuru tık-tak sesleri."
+        "notesSummary": "Malzeme bazlı boncuk sesleri daha dolgun ve sıcak hale getirilerek yenilendi; release notlarına SHA-256 özeti üretimi eklendi."
       }
     }
   ]
