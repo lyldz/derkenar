@@ -323,7 +323,20 @@ test('the shipped catalog snapshot lists nine apps with valid metadata and icons
   assert.equal(byId.get('rasit').latestRelease.apkUrl, 'https://github.com/lyldz/rasit/releases/download/v0.1.2/app-release.apk');
   assert.equal(byId.get('rasit').latestRelease.apkSizeBytes, 55067644);
   assert.equal(byId.get('tesbik').name, 'Tesbik');
-  assert.equal(byId.get('tesbik').latestRelease.tag, 'v0.2.0');
-  assert.equal(byId.get('tesbik').latestRelease.apkUrl, 'https://github.com/lyldz/tesbik/releases/download/v0.2.0/app-release.apk');
+  assert.equal(byId.get('tesbik').latestRelease.tag, 'v0.2.1');
+  assert.equal(byId.get('tesbik').latestRelease.apkUrl, 'https://github.com/lyldz/tesbik/releases/download/v0.2.1/app-release.apk');
   assert.equal(byId.get('tesbik').latestRelease.apkSizeBytes, 1446812);
+
+  const expectedReleases = {
+    'tam-vakti': ['v2.18.2', 'https://github.com/lyldz/tam-vakti/releases/download/v2.18.2/TamVakti-v2.18.2.apk', 3118563],
+    varak: ['android-latest', 'https://github.com/lyldz/Varak/releases/download/android-latest/Varak-v108.08.apk', 6646036],
+    fasila: ['v0.6.1', 'https://github.com/lyldz/fasila/releases/download/v0.6.1/app-release.apk', 2306631],
+    ab: ['v0.6.5', 'https://github.com/lyldz/ab/releases/download/v0.6.5/app-release.apk', 2809155],
+    yekun: ['v100.07', 'https://github.com/lyldz/yekun/releases/download/v100.07/yekun-v100.07-release.apk', 2153468],
+  };
+  for (const [id, [tag, apkUrl, size]] of Object.entries(expectedReleases)) {
+    assert.equal(byId.get(id).latestRelease.tag, tag, id);
+    assert.equal(byId.get(id).latestRelease.apkUrl, apkUrl, id);
+    assert.equal(byId.get(id).latestRelease.apkSizeBytes, size, id);
+  }
 });
