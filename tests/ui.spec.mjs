@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createAppServer } from '../server.js';
 
-const appNames = ['Tam Vakti', 'Varak', 'Fasıla', 'ab', 'Yekün', 'Çuha', 'Evc'];
+const appNames = ['Tam Vakti', 'Varak', 'Fasıla', 'ab', 'Yekün', 'Çuha', 'Evc', 'Rasıt', 'Tesbik'];
 const forbidden = /tasocagi|defterdar|harf\s+tepsisi|pdf-epub|varak-lore|[🚀✨🔥💡🎉]/iu;
 const screenshots = fileURLToPath(new URL('../playwright-screenshots/', import.meta.url));
 const require = createRequire(import.meta.url);
